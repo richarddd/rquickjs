@@ -29,7 +29,7 @@ mod util;
 mod value;
 pub(crate) use safe_ref::*;
 pub mod runtime;
-pub use runtime::Runtime;
+pub use runtime::{JobError, Runtime};
 pub mod context;
 pub use context::{Context, Ctx};
 pub mod class;
@@ -39,9 +39,9 @@ pub use persistent::Persistent;
 pub use result::{CatchResultExt, CaughtError, CaughtResult, Error, Result, ThrowResultExt};
 pub use value::{
     array, atom, convert, function, module, object, promise, proxy, Array, Atom, BigInt, CString,
-    Coerced, Constructor, Exception, Filter, FromAtom, FromIteratorJs, FromJs, Function, IntoAtom,
-    IntoJs, IteratorJs, Module, Null, Object, Promise, Proxy, String, Symbol, Type, Undefined,
-    Value, WriteOptions, WriteOptionsEndianness,
+    CStringEncoding, Coerced, Constructor, Exception, Filter, FromAtom, FromIteratorJs, FromJs,
+    Function, IntoAtom, IntoJs, IteratorJs, Module, Null, Object, Promise, Proxy, String, Symbol,
+    Type, Undefined, Utf8, Value, WriteOptions, WriteOptionsEndianness, Wtf8,
 };
 
 pub mod allocator;

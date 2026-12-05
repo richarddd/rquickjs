@@ -1,6 +1,6 @@
 [package]
 name = "rquickjs-sys"
-version = "0.14.0"
+version = "0.15.0"
 authors = ["Mees Delzenne <mees.delzenne@gmail.com>"]
 edition = "2021"
 license = "MIT"
@@ -19,7 +19,7 @@ version = "0.72"
 optional = true
 
 [build-dependencies.pretty_env_logger]
-version = "0.5"
+version = "0.6"
 optional = true
 
 [features]
